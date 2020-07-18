@@ -12,16 +12,17 @@
 **=> django에서 발생할 수 있는 모든 에러에 대한 설명을 제공하는 웹 서비스가 있다면?**
 
 ## 핵심 기능
-
 ### 검색 기능
  에러의 이름을 서비스 내에서 검색을 하면 
 * **예시코드 + 설명**, 
 * **같은 에러로 질문을 한 사람들의 글**  
+![image1](https://github.com/jang-likelion/snulion8th/blob/yeongjun/image1.jpg)
 <br><br>
 
 ### 수정 기능
  설명이나 예시코드에 추가하고 싶거나 잘못된 내용을 발견했을 경우 **일반 사용자도 내용을 수정**할 수 있음.
 수정에 참여하면 contributor에 username이 실림.
+![image2](https://github.com/jang-likelion/snulion8th/blob/yeongjun/image2.jpg)
 <br>
 효과? 
 * 함께 정보를 채워나가기 때문에 **서비스의 발전에 기여하고 있다는 소속감**
@@ -33,12 +34,14 @@
 ### 질문 기능
  자신의 코드와 함께 질문글을 올림
  검색 기능을 통해 읽은 설명으로도 **해결하지 못한 문제**가 있거나 **추가적으로 궁금한 내용**이 있으면 질문을 할 수 있음. 
-
+![image3](https://github.com/jang-likelion/snulion8th/blob/yeongjun/image3.jpg)
 
 **질문글 해결 과정**
 * 질문글을 읽은 다른 사용자들이 댓글로 해결 방법을 제시. 
 * 질문자가 가장 도움이 된 답변을 채택
 * 해당 질문글과 채택된 답변은 질문글 게시판에서 사라지고 해당 에러 관련글로 병합. 
+![image6](https://github.com/jang-likelion/snulion8th/blob/yeongjun/image6.jpg)
+![image5](https://github.com/jang-likelion/snulion8th/blob/yeongjun/image5.jpg)
 
 **어려운 질문글**
 * 사용자들은 답변이 어려운 질문에 대해 넘김 버튼을 클릭.
